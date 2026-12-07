@@ -1,0 +1,6 @@
+{
+  "standard": "IRC:67-2022 Code of Practice for Road Signs (India)",
+  "totalSigns": 40,
+  "categories": ["mandatory", "cautionary", "informatory"],
+  "offlineBundled": true
+}

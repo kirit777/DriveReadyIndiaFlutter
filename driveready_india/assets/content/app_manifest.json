@@ -1,0 +1,10 @@
+{
+  "appName": "DriveReady India",
+  "tagline": "Learn. Practice. Pass.",
+  "architecture": "offline_only",
+  "requiresBackend": false,
+  "requiresAccount": false,
+  "supportedLocales": ["en", "hi", "gu"],
+  "contentSchemaVersion": 1,
+  "disclaimer": "Educational preparation tool only. Not affiliated with any Regional Transport Office (RTO) or government authority."
+}
