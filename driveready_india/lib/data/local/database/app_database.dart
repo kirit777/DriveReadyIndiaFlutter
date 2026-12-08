@@ -180,6 +180,27 @@ class AppDatabase {
     await batch.commit(noResult: true);
   }
 
+
+  Future<void> resetLocalProgress() async {
+    final Database db = await database;
+    await db.transaction((Transaction txn) async {
+      await txn.delete('test_attempts');
+      await txn.delete('user_question_progress');
+      await txn.delete('daily_activity');
+      await txn.update(
+        'learning_topics',
+        <String, Object?>{
+          'is_completed': 0,
+          'completed_at': null,
+        },
+      );
+      await txn.update(
+        'traffic_signs',
+        <String, Object?>{'is_bookmarked': 0},
+      );
+    });
+  }
+
   Future<void> close() async {
     _openFuture = null;
     if (_database != null && _database!.isOpen) {

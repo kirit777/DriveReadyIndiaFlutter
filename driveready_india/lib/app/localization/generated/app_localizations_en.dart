@@ -652,6 +652,58 @@ class AppLocalizationsEn extends AppLocalizations {
   String get offlineStorageStatusTitle => 'Offline Content Integrity';
 
   @override
+  String get profileScreenTitle => 'Profile & Settings';
+
+  @override
+  String get studyPreferencesSectionTitle => 'Study & Region Preferences';
+
+  @override
+  String get appearanceSectionTitle => 'Appearance & Feedback';
+
+  @override
+  String get themeModeLabel => 'Theme Mode';
+
+  @override
+  String get themeSystemLabel => 'System';
+
+  @override
+  String get themeLightLabel => 'Light';
+
+  @override
+  String get themeDarkLabel => 'Dark';
+
+  @override
+  String get hapticsFeedbackLabel => 'Haptic Feedback';
+
+  @override
+  String get hapticsFeedbackSubtitle =>
+      'Tactile feedback on answer selection and navigation';
+
+  @override
+  String get dataPrivacySectionTitle => 'Offline Storage & Data';
+
+  @override
+  String get resetProgressAction => 'Reset Local Progress';
+
+  @override
+  String get resetProgressSubtitle =>
+      'Clear completed lessons, attempts, notebook items, and history';
+
+  @override
+  String get resetProgressConfirmTitle => 'Reset All Local Progress?';
+
+  @override
+  String get resetProgressConfirmBody =>
+      'This permanently deletes your completed lessons, mock & practice history, wrong answers, and daily streak on this device. Your language and state preferences remain intact.';
+
+  @override
+  String get resetProgressSuccessNotice =>
+      'Local study progress has been reset.';
+
+  @override
+  String get aboutAppSectionTitle => 'About DriveReady India';
+
+  @override
   String get emptyStateDefaultTitle => 'Nothing Here Yet';
 
   @override

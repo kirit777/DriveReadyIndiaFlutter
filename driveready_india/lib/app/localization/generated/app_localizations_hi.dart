@@ -652,6 +652,59 @@ class AppLocalizationsHi extends AppLocalizations {
   String get offlineStorageStatusTitle => 'ऑफ़लाइन सामग्री स्थिति';
 
   @override
+  String get profileScreenTitle => 'प्रोफ़ाइल और सेटिंग्स';
+
+  @override
+  String get studyPreferencesSectionTitle => 'अध्ययन और क्षेत्र प्राथमिकताएँ';
+
+  @override
+  String get appearanceSectionTitle => 'दिखावट और फ़ीडबैक';
+
+  @override
+  String get themeModeLabel => 'थीम मोड';
+
+  @override
+  String get themeSystemLabel => 'सिस्टम';
+
+  @override
+  String get themeLightLabel => 'लाइट';
+
+  @override
+  String get themeDarkLabel => 'डार्क';
+
+  @override
+  String get hapticsFeedbackLabel => 'हैप्टिक फ़ीडबैक';
+
+  @override
+  String get hapticsFeedbackSubtitle =>
+      'उत्तर चयन और नेविगेशन पर स्पर्श प्रतिक्रिया';
+
+  @override
+  String get dataPrivacySectionTitle => 'ऑफ़लाइन संग्रहण और डेटा';
+
+  @override
+  String get resetProgressAction => 'स्थानीय प्रगति रीसेट करें';
+
+  @override
+  String get resetProgressSubtitle =>
+      'पूर्ण पाठ, प्रयास इतिहास, नोटबुक और स्ट्रीक साफ़ करें';
+
+  @override
+  String get resetProgressConfirmTitle =>
+      'क्या सभी स्थानीय प्रगति रीसेट करनी है?';
+
+  @override
+  String get resetProgressConfirmBody =>
+      'यह इस डिवाइस पर आपके पूर्ण पाठ, मॉक और अभ्यास इतिहास, गलत उत्तर और दैनिक स्ट्रीक को स्थायी रूप से हटा देगा। भाषा और राज्य सेटिंग्स सुरक्षित रहेंगी।';
+
+  @override
+  String get resetProgressSuccessNotice =>
+      'स्थानीय अध्ययन प्रगति रीसेट कर दी गई है।';
+
+  @override
+  String get aboutAppSectionTitle => 'DriveReady India के बारे में';
+
+  @override
   String get emptyStateDefaultTitle => 'अभी कोई डेटा नहीं है';
 
   @override

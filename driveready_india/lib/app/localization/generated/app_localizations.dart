@@ -1300,6 +1300,102 @@ abstract class AppLocalizations {
   /// **'Offline Content Integrity'**
   String get offlineStorageStatusTitle;
 
+  /// No description provided for @profileScreenTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Profile & Settings'**
+  String get profileScreenTitle;
+
+  /// No description provided for @studyPreferencesSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Study & Region Preferences'**
+  String get studyPreferencesSectionTitle;
+
+  /// No description provided for @appearanceSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Appearance & Feedback'**
+  String get appearanceSectionTitle;
+
+  /// No description provided for @themeModeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Theme Mode'**
+  String get themeModeLabel;
+
+  /// No description provided for @themeSystemLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'System'**
+  String get themeSystemLabel;
+
+  /// No description provided for @themeLightLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Light'**
+  String get themeLightLabel;
+
+  /// No description provided for @themeDarkLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Dark'**
+  String get themeDarkLabel;
+
+  /// No description provided for @hapticsFeedbackLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Haptic Feedback'**
+  String get hapticsFeedbackLabel;
+
+  /// No description provided for @hapticsFeedbackSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tactile feedback on answer selection and navigation'**
+  String get hapticsFeedbackSubtitle;
+
+  /// No description provided for @dataPrivacySectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Offline Storage & Data'**
+  String get dataPrivacySectionTitle;
+
+  /// No description provided for @resetProgressAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset Local Progress'**
+  String get resetProgressAction;
+
+  /// No description provided for @resetProgressSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear completed lessons, attempts, notebook items, and history'**
+  String get resetProgressSubtitle;
+
+  /// No description provided for @resetProgressConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reset All Local Progress?'**
+  String get resetProgressConfirmTitle;
+
+  /// No description provided for @resetProgressConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This permanently deletes your completed lessons, mock & practice history, wrong answers, and daily streak on this device. Your language and state preferences remain intact.'**
+  String get resetProgressConfirmBody;
+
+  /// No description provided for @resetProgressSuccessNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Local study progress has been reset.'**
+  String get resetProgressSuccessNotice;
+
+  /// No description provided for @aboutAppSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'About DriveReady India'**
+  String get aboutAppSectionTitle;
+
   /// No description provided for @emptyStateDefaultTitle.
   ///
   /// In en, this message translates to:

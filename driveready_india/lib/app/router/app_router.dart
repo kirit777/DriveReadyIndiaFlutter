@@ -7,7 +7,6 @@ import '../../features/bookmarks/bookmarks_notebook_screen.dart';
 import '../../features/daily_challenge/daily_challenge_screen.dart';
 import '../../features/home/home_dashboard_screen.dart';
 import '../../features/home/main_shell_screen.dart';
-import '../../features/home/tab_overview_screen.dart';
 import '../../features/learning/learning_hub_screen.dart';
 import '../../features/learning/topic_detail_screen.dart';
 import '../../features/mock_test/mock_exam_screen.dart';
@@ -16,6 +15,7 @@ import '../../features/mock_test/mock_test_result_screen.dart';
 import '../../features/onboarding/onboarding_screen.dart';
 import '../../features/onboarding/setup_preferences_screen.dart';
 import '../../features/practice/practice_hub_screen.dart';
+import '../../features/profile/profile_settings_screen.dart';
 import '../../features/practice/practice_session_screen.dart';
 import '../../features/practice/practice_summary_screen.dart';
 import '../../features/progress/progress_analytics_screen.dart';
@@ -25,7 +25,6 @@ import '../../features/splash/splash_screen.dart';
 import '../../features/traffic_signs/sign_detail_screen.dart';
 import '../../features/traffic_signs/sign_flashcard_screen.dart';
 import '../../features/traffic_signs/traffic_sign_explorer_screen.dart';
-import '../localization/generated/app_localizations.dart';
 import 'app_routes.dart';
 
 final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
@@ -237,15 +236,7 @@ final Provider<GoRouter> appRouterProvider = Provider<GoRouter>((Ref ref) {
                 path: AppRoutes.profile,
                 name: 'profile',
                 builder: (BuildContext context, GoRouterState state) {
-                  final AppLocalizations l10n = AppLocalizations.of(context);
-                  return TabOverviewScreen(
-                    title: l10n.navProfile,
-                    subtitle:
-                        'Manage your selected Indian state, language, dark/light appearance, and offline study preferences.',
-                    badgeLabel: 'Profile & Settings',
-                    icon: Icons.person_rounded,
-                    showQuickPreferences: true,
-                  );
+                  return const ProfileSettingsScreen();
                 },
               ),
             ],
